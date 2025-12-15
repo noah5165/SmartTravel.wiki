@@ -5,9 +5,24 @@ With SmartTravel, students will be able to block out study times by “booking a
 
 ## Pages
 
-Home 
-- activate airplane mode
-- book a flight
-- view itinerary
-- view future trips
-- view and spend SmartTravel points
+1. Home / Flight Selection
+
+- Displays the plane icon and main action buttons.
+
+Buttons available:
+
+Start Timer / Book a Flight: Launches a Pomodoro-style “flight” session for focused study time.
+
+View History: Shows past completed flights (study sessions) and stats.
+
+
+2. Timer / Flight Session
+
+Tracks the study session (flight duration) using Pomodoro intervals.
+
+Displays time for the current “flight.”
+
+
+3. History
+
+Shows all past completed flights (study sessions).
